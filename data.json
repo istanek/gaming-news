@@ -3,6 +3,82 @@
     "source":  "Notion – Personal Home / Gaming News",
     "editions":  [
                      {
+                         "date":  "2026-11-28",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-11-28-426562df707b8142b644f167dfabda09",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Team Cherry oznámilo, že první velké DLC Sea of Sorrow pro Hollow Knight: Silksong vyjde za dva týdny, bude zdarma pro všechny hráče a přidá rybaření (Zing, Kotaku)"
+                                                            },
+                                                            {
+                                                                "text":  "GTA 6 běží ve cloudové verzi i na starém Xboxu One překvapivě obstojně, jak ukázal test Digital Foundry (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "CD Projekt vydal rozsáhlý update remasteru Zaklínače 3 s řadou oprav, novinkami a podporou cross-platform modifikací (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "Hra Cronos: The New Dawn dostane kompletní edici, která doprovodí chystané příběhové rozšíření (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "Playground Games slibuje, že Fable bude mít více dialogů než Skyrim a Mass Effect 3 dohromady (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "Jedna z nejlépe hodnocených Star Wars her, vydaná teprve minulý měsíc, je zdarma k vyzkoušení v PS Plus Premium (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "Na Steamu odstartoval výprodej Black Friday s širokou nabídkou slev na hry (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "PlayStation spustil vlastní akci Black Friday se slevami na tituly i herní příslušenství (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "GOG rozdává zdarma postapokalyptický zombie survival, nabídka je však časově omezená (Zing)"
+                                                            },
+                                                            {
+                                                                "text":  "Producent Persony naznačil, že po Personě 6 se na Personu 7 nebude čekat deset let, protože chce zefektivnit vývoj (Kotaku)"
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešek patří hlavně Hollow Knight: Silksong, jehož bezplatné DLC Sea of Sorrow dostalo datum vydání, a tradičním výprodejům Black Friday na Steamu a PlayStationu. Z her vyčnívají také novinky kolem Zaklínače 3 a Cronos: The New Dawn."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Týden po vydání GTA 6 hra stále dominuje hernímu průmyslu a po rekordních tržbách prvního dne se začíná hodnotit její širší dopad na trh (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Call of Duty: Modern Warfare 4 vynesl launcher Call of Duty HQ na první místo žebříčku PC tržeb Newzoo a na druhé místo na konzolích (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "text":  "Studio Marvelous (Story of Seasons) nabízí dobrovolné odchody a chce snížit počet zaměstnanců o 65 pozic (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "text":  "Fanoušci se obávají, že remake The Simpsons: Hit & Run mohl být zrušen kvůli propouštění ve studiu (Kotaku)"
+                                                            },
+                                                            {
+                                                                "text":  "Firma Mastered získala financování na školení herních studií v západní Anglii, které pokrývá 90 % nákladů (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "text":  "Producenti Danganronpy a Paranormasightu diskutovali, zda streamování her škodí prodejům (Kotaku)"
+                                                            },
+                                                            {
+                                                                "text":  "Pirátské PC verze GTA 6 vyvolávají otázky kolem nových nástrojů a starého problému s pirátstvím (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "text":  "Business položek je 7 (z toho 2 jen okrajově související), takže jich není celých 10."
+                                                            }
+                                                        ],
+                                              "summary":  "Trh nadále ovlivňuje GTA 6, které dominuje i týden po vydání, a silný start Modern Warfare 4 na PC. Na druhé straně pokračují úsporná opatření, například u Marvelous, a obavy ze zrušených projektů."
+                                          }
+                                      ],
+                         "title":  "Gaming News 2026-11-28"
+                     },
+                     {
                          "date":  "2026-11-27",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-11-27-425562df707b8138a02dd1c5eed06247",
                          "sections":  [
