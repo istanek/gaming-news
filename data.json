@@ -1,7 +1,73 @@
 {
     "generated":  "2026-11-27",
     "source":  "Notion – Personal Home / Gaming News",
-    "editions":  [
+    "editions":  [    {
+        "date":  "2026-11-29",
+        "url":  "https://app.notion.com/p/Gaming-News-2026-11-29-427562df707b816fb338ddc2b22f0adb",
+        "sections":  [
+                         {
+                             "name":  "Herní oznámení",
+                             "items":  [
+                                           {
+                                               "star":  true,
+                                               "text":  "Warframe dostane v prosinci masivní update Tau, který je podle tvůrců tak rozsáhlý, že by mohl být považován za Warframe 2 (zing)"
+                                           },
+                                           {
+                                               "text":  "Rayman Legends Retold se prodává lépe, než Ubisoft čekal, fyzické edice jsou ve velkých řetězcích vyprodané (zing)"
+                                           },
+                                           {
+                                               "text":  "Iron Man od EA by se podle dvou nových indicií mohl ukázat na letošních The Game Awards (zing)"
+                                           },
+                                           {
+                                               "text":  "Vermintide 2 otevírá dveře modderům: Fatshark zveřejnil vývojářské nástroje včetně editoru úrovní a modovaný režim dostane vlastní progres (zing)"
+                                           },
+                                           {
+                                               "text":  "Remake The Simpsons: Hit & Run byl pravděpodobně zrušen, vývojáři z New Radical Games naznačili, že studio muselo projekt ukončit (zing)"
+                                           },
+                                           {
+                                               "text":  "Skate končí se sezónními updaty, live-service passy i herní měnou; Full Circle chce přejít na „agilnější\" přístup k updatům a hru nadále podporovat (Kotaku)"
+                                           },
+                                           {
+                                               "text":  "Ginuwine vydal AI-generovanou beat-em-up hru My Ride: The Ginuwine Story Game o vloupání do Sony a krádeži jeho masterů (Kotaku)"
+                                           },
+                                           {
+                                               "text":  "Japonský mnich tvrdí, že do PlayStation hry z 90. let Yaoi Junichi Gokuhi Project UFO Wotsuie!! propašoval utajované dokumenty NASA o UFO (Kotaku)"
+                                           },
+                                           {
+                                               "text":  "Šéf Cyberpunku 2 Igor Sarzyński žertoval o zrušení hry kvůli GTA 6, nový titul Rockstaru označil za technologický zázrak a ujistil, že Cyberpunk jde vlastní cestou (zing)"
+                                           },
+                                           {
+                                               "text":  "Nintendo Switch 2 bundle „Choose Your Game\" je při Black Friday zpět skladem a nabízí na výběr Pokemon Pokopia, Donkey Kong Banana nebo Mario Kart World (IGN)"
+                                           }
+                                       ],
+                             "summary":  "Největší tahák dne je chystaný update Tau pro Warframe, který má velikostí připomínat nový díl. Zajímavá je i změna strategie u Skate a otevření Vermintide 2 modderům. Ze zrušeného Simpsons remaku naopak čiší spíš zklamání."
+                         },
+                         {
+                             "name":  "Business",
+                             "items":  [
+                                           {
+                                               "text":  "Business položek je dnes méně než 5 (cca 4 relevantní), uvádím ty, které jsou."
+                                           },
+                                           {
+                                               "star":  true,
+                                               "text":  "Rayman Legends Retold překonává prodejní očekávání Ubisoftu a jeho úspěch by mohl rozhodnout o budoucnosti série (zing)"
+                                           },
+                                           {
+                                               "text":  "Ubisoft podle zaměstnanců tlačí na využívání generativní AI a týmy musí vysvětlovat, proč ji nepoužívají; firma popírá, že by byla povinná (zing)"
+                                           },
+                                           {
+                                               "text":  "Wizards of the Coast předá autorům peníze z AI žaloby včetně podílu, kterého se vydavatel dobrovolně vzdal (zing)"
+                                           },
+                                           {
+                                               "text":  "Skate přechází od live-service modelu (passy, herní měna, sezóny) k agilnějšímu vývoji, což mění monetizační strategii hry (Kotaku)"
+                                           }
+                                       ],
+                             "summary":  "Business zpráv je dnes poskrovnu a týkají se hlavně Ubisoftu. Dobré prodeje Rayman Legends Retold kontrastují s vnitřním tlakem na AI ve firmě. Téma AI a autorských práv řeší i Wizards of the Coast."
+                         }
+                     ],
+        "title":  "Gaming News 2026-11-29"
+    },
+                     
                      {
                          "date":  "2026-11-28",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-11-28-426562df707b8142b644f167dfabda09",
