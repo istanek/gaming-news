@@ -1,7 +1,72 @@
 {
     "generated":  "2026-11-27",
     "source":  "Notion – Personal Home / Gaming News",
-    "editions":  [    {
+    "editions":  [{
+    "date":  "2026-11-30",
+    "url":  "https://app.notion.com/p/Gaming-News-2026-11-30-428562df707b8113a6b0e82ddbdd3892",
+    "sections":  [
+                     {
+                         "name":  "Herní oznámení",
+                         "items":  [
+                                       {
+                                           "star":  true,
+                                           "text":  "Rockstarův GTA 6 rozjel obrovskou vlnu zájmu o skladbu „Run Away With Me\" od Carly Rae Jepsen, která je nově znovu objevována a zpěvačka říká, že se kvůli hře stane „late-in-life gamerem\" (IGN, Kotaku)"
+                                       },
+                                       {
+                                           "text":  "Red Dead Redemption 2 dosáhl nového rekordu v počtu souběžných hráčů na Steamu, zatímco fanoušci Rockstaru čekají na oznámení PC verze GTA 6 (IGN)"
+                                       },
+                                       {
+                                           "text":  "Unikly záběry ze zrušené open-world hry Star Wars od EA, projektu „Orca\", zhruba tříminutové video z rané fáze vývoje připomíná sérii Uncharted (Kotaku, Zing)"
+                                       },
+                                       {
+                                           "text":  "Herečka Manni L. Perez, představitelka Lucie v GTA 6, promluvila o své roli a o tom, že na hře pracovala téměř deset let (Zing)"
+                                       },
+                                       {
+                                           "text":  "Terraria chystá druhou fázi crossplaye, která dorazí na začátku roku 2027 (Zing)"
+                                       },
+                                       {
+                                           "text":  "Nové patentové přihlášky Nintenda naznačují možné propojení Switche a konzole DS, návrat her z DS ale zatím potvrzen není (Zing)"
+                                       },
+                                       {
+                                           "text":  "Steam dočasně stáhl kultovní střílečku You Are Empty poté, co její původní tvůrce požadoval, aby byla zdarma, a spor s vydavatelem se vedl přímo na stránce hry (Kotaku)"
+                                       },
+                                       {
+                                           "text":  "Bývalý vývojář id Software prozradil, proč byl zrušený DOOM 4 odložen: mohla to být skvělá hra, ale nebyl to DOOM (Zing)"
+                                       },
+                                       {
+                                           "text":  "Netflixový live-action seriál Assassin's Creed dokončil v listopadu natáčení a podle režiséra má odpovídat loru her (Zing)"
+                                       },
+                                       {
+                                           "text":  "Humble Bundle nabízí v rámci Black Friday devět rozšíření a DLC pro Destiny 2, včetně Renegades a The Final Shape, za pouhých 17 USD (IGN)"
+                                       }
+                                   ],
+                         "summary":  "Dnešním tématem je jednoznačně GTA 6, které ovlivňuje i popkulturu a zájem o starší tituly Rockstaru. Zajímavé jsou také úniky a historky o zrušených hrách (Star Wars od EA, DOOM 4) a Black Friday slevy na herní obsah."
+                     },
+                     {
+                         "name":  "Business",
+                         "items":  [
+                                       {
+                                           "star":  true,
+                                           "text":  "Studio Build a Rocket Boy, autoři propadáku MindsEye, oficiálně žaluje „sabotéry\", které viní z neúspěchu hry, a snaží se tak pokrýt rostoucí dluhy (Zing, Kotaku)"
+                                       },
+                                       {
+                                           "text":  "YouTuber, kterého se soudní spor Build a Rocket Boy týká, říká, že ho žaloba pravděpodobně připraví o dům (Kotaku)"
+                                       },
+                                       {
+                                           "text":  "Disney's Hexed propadl v kinech: za prvních pět dní po premiéře na Den díkůvzdání utržil jen 57 milionů dolarů (IGN)"
+                                       },
+                                       {
+                                           "text":  "Spor o vlastnictví hry You Are Empty mezi současným vydavatelem a původním tvůrcem vedl k dočasnému stažení ze Steamu (Kotaku)"
+                                       },
+                                       {
+                                           "text":  "Fanatical spustil Black Friday výprodej s tisíci slevami na PC hry a Humble nabízí slevový bundle Destiny 2 (IGN)"
+                                       }
+                                   ],
+                         "summary":  "Dnešní business zprávy se točí hlavně kolem právních sporů, především kauzy Build a Rocket Boy a MindsEye. Čísla o akvizicích, financích či propouštění dnes chybí a trh ovládly hlavně výprodejové akce kolem Black Friday a Cyber Monday."
+                     }
+                 ],
+    "title":  "Gaming News 2026-11-30"
+},    {
         "date":  "2026-11-29",
         "url":  "https://app.notion.com/p/Gaming-News-2026-11-29-427562df707b816fb338ddc2b22f0adb",
         "sections":  [
