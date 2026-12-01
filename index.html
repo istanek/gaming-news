@@ -40,6 +40,18 @@
   .stats { display: flex; gap: 1.5rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap; }
   .stats span { color: var(--text-dim); font-size: .85rem; }
   .stats b { color: var(--accent2); }
+  .refresh-btn {
+    margin-top: 1rem;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: .45rem 1.1rem;
+    font-size: .9rem;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  .refresh-btn:hover { background: var(--accent); color: #0d1117; }
   main { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
   .day { margin-bottom: 1rem; }
   .day-head {
@@ -124,6 +136,7 @@
     <span><b id="stat-items">–</b> zpráv</span>
     <span>nejnovější: <b id="stat-latest">–</b></span>
   </div>
+  <button class="refresh-btn" id="refresh-btn" title="Načíst aktuální verzi stránky">🔄 Refresh</button>
 </header>
 <main>
   <div id="days"></div>
@@ -1990,6 +2003,10 @@ DATA.archive.forEach(a => {
 document.getElementById('stat-editions').textContent = DATA.editions.length + DATA.archive.length;
 document.getElementById('stat-items').textContent = DATA.editions.reduce((n, e) => n + e.sections.reduce((m, s) => m + s.items.length, 0), 0);
 document.getElementById('stat-latest').textContent = DATA.editions[0].date;
+
+document.getElementById('refresh-btn').addEventListener('click', () => {
+  location.reload();
+});
 </script>
 </body>
 </html>
