@@ -3,6 +3,105 @@
     "source":  "Notion – Personal Home / Gaming News",
     "editions":  [
                      {
+                         "date":  "2026-12-02",
+                         "title":  "Gaming News 2026-12-02",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-02-42a562df707b81a69889dfe2ae140155",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Star Wars: Starfighter odhalil premiérový trailer s Ryanem Goslingem a přesné datum vydání, fanoušci už řeší teorie o Matt Smithovi, Mara Jade i Kadeovi (Zing, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "GTA 6 je venku a hráči objevují další detaily: skryté vtípky v telefonních číslech a QR kódech, hra ve hře Tenebrae Lux s easter eggem i nové heist strategie (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Rockstar pro GTA 6 najal skutečné závodníky, kteří pomáhali s řízením a fyzikou vozidel (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Jason Schreier naznačil, že GTA VI by mohlo časem dostat víc obsahu než jen GTA VI Online (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Kirby and the World Beyond dostal datum vydání v roce 2027 a je v předprodeji, fyzická verze je ale jen game-key card (IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Level-5 oznámilo novou hru Professor Layton and Moon Princess Kaguya, která v sérii poprvé zavede profesora do Japonska (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Skyblivion po čtrnácti letech vývoje prozradil orientační datum vydání (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Phantom Blade Zero má oficiálně v práci nový obsah, režisér poděkoval hráčům za úspěšný start (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Stardew Valley: fanoušci věří, že ConcernedApe v aktualizaci 1.7 naznačuje rozšíření Joja větve (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Dawn of War IV nabídne režim malování figurek a Marathon se blíží k velké aktualizaci 2.0 v březnu (Kotaku)"
+                                                            }
+                                                        ],
+                                              "summary":  "Prosinec stojí ve znamení GTA 6, kolem kterého se točí většina zpráv, od technických detailů po easter eggy. Z dalších novinek vyčnívá trailer na Star Wars: Starfighter a oznámení nového Professora Laytona."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Valve zrušil únorový Steam Next Fest 2027 kvůli výraznému nárůstu her a zpožděním při kontrole a onboardingu, což vyvolalo kritiku z branže (GamesIndustry.biz, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Xbox se podle zpráv blíží dohodě o prodeji studia Arkane Lyon, která by umožnila vydání Marvel's Blade, možná kolem roku 2028 (IGN, Zing, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Značka Zenimax končí a Bethesda ji nahrazuje jako vydavatelská značka pro Fallout, The Elder Scrolls či Wolfenstein (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Německé studio Yager, autoři Spec Ops: The Line, míří do insolvence (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Fenris Creations (Eve Online) propouští v Reykjavíku a podobné kroky navrhuje i pro londýnské studio (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Zaměstnanci Star Wars Eclipse byli údajně zasaženi restrukturalizací ve studiu Quantic Dream (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Game Pass odhalil nabídku na první půlku prosince s 14 tituly a všechny tři BioShocky mají přijít později v měsíci, stejně jako Schedule 1 (Zing, IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "PS Plus má novou prosincovou nabídku tří her (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Niko Partners odhaduje růst výdajů hráčů v Asii a MENA o 4,5 % na 92,8 mld. USD v roce 2026 (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Francouzské indie studio Runes Studio získalo investici 2 mil. € na spoluinvestování do her s cílem vydávat jednu hru ročně do roku 2031 (GamesIndustry.biz)"
+                                                            }
+                                                        ],
+                                              "summary":  "Business zprávy dnes ovládá rušení Steam Next Festu a nejistá budoucnost Arkane s Bladem. Pokračují propouštění a restrukturalizace (Fenris, Quantic Dream, Yager), zatímco předplatné Game Pass a PS Plus láká novými tituly."
+                                          }
+                                      ]
+                     },
+                     {
                          "date":  "2026-12-01",
                          "title":  "Gaming News 2026-12-01",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-12-01-429562df707b8165a62df56398b180d6",
