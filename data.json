@@ -3,6 +3,105 @@
     "source":  "Notion – Personal Home / Gaming News",
     "editions":  [
                      {
+                         "date":  "2026-12-05",
+                         "title":  "Gaming News 2026-12-05",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-05-42d562df707b816f976deeedcf68e650",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Level-5 slíbil postupně uvolnit přísná pravidla pro streamování a spoilery u hry Professor Layton and the New World of Steam, po vlně kritiky od hráčů i médií (IGN; Kotaku kritizuje, že studio nemůže regulovat ani tipy a návody)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Podle Bloombergu měl být debutový trailer Marvel\u0027s Iron Man od EA původně součástí The Game Awards, ale po srpnovém úniku gameplaye byl z programu vyřazen (IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Herec Stephen Root, hlas Briana Hedera v GTA 6, uvedl, že pro hru nahrál neuvěřitelných 15 000 replik dialogů (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Zpěvačka Carly Rae Jepsen sdílela video, jak hraje jednu z nejlepších misí prvního dějství GTA 6 se svou písní „Run Away With Me\" (IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Dispatch dostane druhou sérii, což studio oznámilo při oslavě prvního výročí hry (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Série Thief se vrací jako top-down deckbuilder *Thief: Reign of Ash*, který vyjde v létě 2027 exkluzivně na PC (Kotaku, Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Wolverine dostal zdarma prosincový update s permadeath režimem, boss rushem a novými způsoby boje (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Alien Trilogy dostane remaster pro moderní PC a konzole (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Prison Architect 2 dostal nové ukázky a orientační datum vydání po převzetí vývoje novým studiem (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Arkham Horror: The Card Game vyjde v roce 2027 na PC a Mac (IGN)"
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešním tématem byl hlavně The Game Awards (únik kolem Iron Mana) a GTA 6, které stále generuje zajímavosti od hlasových herců i slavných hráčů. Zajímavé je i oživení značek jako Thief, Alien a Prison Architect."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Activision koupilo studio Methodical Games z Raleigh, které povede vývoj dalšího dílu Halo (GamesIndustry.biz, Zing)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Dan Houser, spolutvůrce GTA, chystá novou AAA hru s otevřeným světem a satirou; projekt už má vydavatele (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Playtika podruhé letos snižuje stavy o 15 %, ohroženo je zhruba 375 pracovních míst (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "eBay stáhne aukci herního trezoru Game Informer od GameStopu za 100 milionů dolarů kvůli porušení pravidel; Game Informer mezitím GameStop oficiálně požádal o jeho vrácení (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Britské ministerstvo DCMS po výzkumu, podle něhož 45 % dětí utrácí za loot boxy, zavedlo čtyřbodový plán na posílení ochrany (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "W4 Games darovalo svou komerční technologii pro portování na konzole nadaci Godot Foundation (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Unity slibuje AI nástroje typu „vibecoding\", s nimiž půjde vytvářet hry, aniž by bylo nutné spouštět samotný engine (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Steam se potýká se záplavou AI her, z nichž většinu téměř nikdo nehraje, a algoritmus podle komentáře problém nevyřeší (Zing, GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Únorový Steam Next Fest zrušen; jeho roli se snaží nahradit akce z itch.io, Six One Indie a další (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Twin Harbour Interactive jmenovalo novým CEO Philipa Brooka v rámci prosincového přehledu personálních změn (GamesIndustry.biz)"
+                                                            }
+                                                        ],
+                                              "summary":  "Business témata dnes tvořily akvizice kolem Halo, propouštění v Playtice a regulace loot boxů ve Velké Británii. Do popředí se dostává i problém AI obsahu na Steamu a v herních nástrojích, který řeší platformy i vývojáři."
+                                          }
+                                      ]
+                     },
+                     {
                          "date":  "2026-12-04",
                          "title":  "Gaming News 2026-12-04",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-12-04-42c562df707b81a0a6f7ef64cc6eb4df",
