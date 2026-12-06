@@ -3,6 +3,77 @@
     "source":  "Notion – Personal Home / Gaming News",
     "editions":  [
                      {
+                         "date":  "2026-12-06",
+                         "title":  "Gaming News 2026-12-06",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-06-42e562df707b81a7838ac83beeaeaa38",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Epic Games odhalil Fortnite Infinite, novou éru hry s jednou z největších změn hratelnosti za poslední roky, která startuje ještě dnes. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Souhrn k Fortnite Infinite přináší odhalení z události Out of Time, novou mapu a patch notes. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Na Drakeově koncertu Out of Time ve Fortnite se sešlo přes 19 milionů hráčů, což je nový světový rekord. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nová várka „99 neuvěřitelných detailů v GTA 6\" ukazuje další příklady propracovanosti hry. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Power Rangers: Battle for the Grid končí koncem měsíce a z digitálních obchodů se stahuje okamžitě. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Modifikace The Chronicles of Myrtana: Archolos pro Gothic 2 dostane edici Mod of the Decade s novými questy, kouzly a Hardcore Mode, datum vydání je již známé. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Fanouškovský projekt OpenD2K oživuje Dune 2000 v moderní podobě, nově včetně online hry a kooperace. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "GOG sbírá fotografie herních krabic z celého světa pro unikátní mapu herních vzpomínek. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Toby Fox, tvůrce Deltarune, vydal vzácné prohlášení k reakcím fanoušků na jeho osobní život. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nejlepší slevy dne zahrnují Nintendo Switch 2, Onimusha: Way of the Sword a Metaphor: ReFantazio. (IGN)"
+                                                            }
+                                                        ],
+                                              "summary":  null
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Blizzard zakládá tým pro své klasické série a povede ho Holly Longdale, dosavadní šéfka World of Warcraft, která opouští vedení WoW. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "YouTube údajně plánuje demonetizovat hudbu generovanou umělou inteligencí a zavést nástroje na její označování, týden po přísném zákazu na Tidalu. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Power Rangers: Battle for the Grid po sedmi letech končí a je okamžitě staženo z prodeje, což je ukončení služby a delisting. (Kotaku)"
+                                                            }
+                                                        ],
+                                              "summary":  null
+                                          }
+                                      ]
+                     },
+                     {
                          "date":  "2026-12-05",
                          "title":  "Gaming News 2026-12-05",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-12-05-42d562df707b816f976deeedcf68e650",
