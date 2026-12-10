@@ -3,6 +3,350 @@
     "source":  "Notion – Personal Home / Gaming News",
     "editions":  [
                      {
+                         "date":  "2026-12-10",
+                         "title":  "Gaming News 2026-12-10",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-10-432562df707b8108a079e9e40350ec61",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Twin Peaks hra byla oficiálně oznámena, s prvním pohledem na gameplay a vysvětlením propojení s původním seriálem Davida Lynche (IGN, Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Path of Exile 2 dostalo před plným vydáním, které proběhne za méně než 48 hodin, rozsáhlé nerfy tříd a komunita je vítá (IGN)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Call of Juarez: Gunslinger je na Steamu zdarma k trvalému získání (IGN, Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Prosincová nabídka PS Plus Extra a Premium přináší devět her včetně Astro Bota (Zing, Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "První trailer na film Sonic 4 odhaluje cestování časem, Amy a Shadowa a množství odkazů na herní předlohy (IGN, Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nový Spyro zřejmě předčasně prozradil datum vydání i cenu, oficiální potvrzení má následovat brzy (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Injustice 3 uniklo na internet těsně před The Game Awards a fanoušci čekají oznámení na show (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Zaklínač 4 v předstihu odhalil nový obrázek a podporu české lokalizace (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Helldivers 2 chystá crossover s Dunou v novém Legendary Warbondu (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Česká hra Hubert, ve které hrajete za ovčáckého psa, míří na PlayStation 5 s češtinou a známým datem vydání (Zing)."
+                                                            }
+                                                        ],
+                                              "summary":  "Den před The Game Awards je plný úniků a předběžných odhalení (Injustice 3, Spyro, Zaklínač 4). Největším oznámením je Twin Peaks hra. Vydání Path of Exile 2 a dárky v podobě free her a PS Plus doplňují očekávání před show."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Sony stanovilo termín 1. prosince 2027, do kterého mohou vydavatelé objednávat disky pro nové hry na PlayStation, a fyzická výroba má skončit v lednu 2028 (GamesIndustry.biz, Zing)."
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Switch 2 vyhrála Black Friday a převzala prvenství od PS5, a to s velkým náskokem (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Bonfire Studios Roba Parda se zavírá poté, co jeho debut Arkheron nepřilákal dost hráčů v Early Access (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "South of Midnight dostane televizní seriál od Higher Ground Productions, firmy manželů Obamových (GamesIndustry.biz, Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Zavření BioWare: EA stále vytěžuje značky Dragon Age a Mass Effect, například prodejem merchandise (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "GTA 6 Online podle zdrojů nevyjde dříve než v létě 2027, možná později (Kotaku, IGN)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nezávislý vývojář uzavřel dohodu s Fortnite a přenese do něj své postavy, aby studio přežilo (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Epic Games čelí kritice kvůli využití AI ve Fortnite a vedení se do diskuze zapojuje na X s neúspěšným výsledkem (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Paradox vysvětluje využití AI ve vývoji po kritice DLC pro Crusader Kings 3 a CD Projekt Red vyvíjí interní AI nástroje, přičemž obsah má zůstat dílem lidí (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nově založená Strand Talent Partners vstupuje na trh náboru v herním průmyslu, který je selektivnější, ale ukazuje známky naděje (GamesIndustry.biz)."
+                                                            }
+                                                        ],
+                                              "summary":  "Business dnes určují konec fyzických disků na PlayStation a úspěch Switch 2 na Black Friday. Zavírání studií (Bonfire, BioWare) a spory kolem AI ukazují, že průmysl je stále pod tlakem. Pozitivní zprávou je adaptace her do televizní podoby a opatrné oživení náboru."
+                                          }
+                                      ]
+                     },
+                     {
+                         "date":  "2026-12-09",
+                         "title":  "Gaming News 2026-12-09",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-09-431562df707b81c9bc64e7b9f82af1bc",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "GTA 6 vyšlo a miliony hráčů už procházejí fiktivní Floridou; Rockstar mezitím vydal třetí aktualizaci (patch 1.003), která opravuje ukládání i některé rozbité mise na PlayStationu a Xboxu. (Zing, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "GTA 6 je nově hratelné i bez konzole přes Samsung Smart TV a Xbox Cloud Gaming. (IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Seznam 60 her v dlouhém výběru cen BAFTA Games Awards 2027 zahrnuje GTA 6, Resident Evil Requiem, Mixtape, Horses, Big Walk, Galactic Racer a Ocarina of Time; ceny se předají v dubnu 2027. (IGN, GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Fanoušci GTA 6 pátrají po rozsáhlé konspiraci s „gliding manem“ a věžemi hlídačů požárů, která je posílá po celé mapě Leonidy. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Anime „GTA“ Ananta má nový gameplay trailer a potvrzenou konzolovou exkluzivitu pro PlayStation. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Metro 2039 se prý vrací k temnějším, stísněnějším a lineárním tunelům místo otevřeného světa z Exodusu. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Oznámení zombie akce Back 4 Blood 2 je zřejmě blízko, protože unikl obrázek lákající na uzavřený test. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Cyberpunk 2077 dostal patch z aktualizace Edgerunners II, který zeslabil nově přidaný styl hraní s dvěma zbraněmi. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Postapokalyptický western Guns of Eschaton, poslední projekt art directora Half-Life 2 Viktora Antonova, je venku. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nový trailer na seriál Harry Potter ukazuje první řadu, jejíž úvodní dvě epizody budou uvedeny o Vánocích. (Zing)"
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešním tématem je opět GTA 6, od oprav přes cloudové hraní až po fanouškovské teorie a nominace na BAFTA. Mimo něj vyčnívají oznámení ze žánru post-apo a hororu (Metro 2039, Back 4 Blood 2) a rostoucí konkurence v podobě anime open-world titulu Ananta."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Sony podle zpráv dává vydavatelům čas do 1. prosince 2027 na objednávky fyzických disků pro PlayStation, než výroba na začátku roku 2028 skončí. (IGN, Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "GTA 6 mělo v den vydání 32,5 milionu prodaných kopií, což je největší launch v dějinách zábavního průmyslu. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Kai Cenat podepsal s Amazonem smlouvu na obsah za 125 milionů dolarů, další krok streamerů do televizní tvorby. (Kotaku)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Rob Pardo, bývalý kreativní ředitel Blizzardu, ohlásil zavření Bonfire Studios kvůli nedostatku peněz; hra Arkheron přestane fungovat 31. prosince 2026. (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Blizzard letos nepořádá BlizzCon příští rok, tradiční akce se vrátí až v roce 2028. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Camouflaj, autor Batman: Arkham Shadow a Iron Man VR, se oddělil od Meta a funguje jako nezávislé studio. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Square Enix znovu spustil značku Square Enix Collective, vydavatelský a investiční label pro hry kategorie A až AA, a to i pro obsah mimo Japonsko. (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Onimusha: Way of the Sword od Capcomu překonalo 2 miliony prodaných kopií. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Británie od 26. května 2027 zakáže sociální sítě pro osoby do 16 let, hry vyjímá, ale YouTube, Twitch a Discord se zákaz týká. (GamesIndustry.biz)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "IGN Entertainment spouští v únoru indie showcase napříč IGN, Eurogamer a Rock Paper Shotgun. (GamesIndustry.biz)"
+                                                            }
+                                                        ],
+                                              "summary":  "Nejdůležitější je konec fyzických disků PlayStation a rekordní start GTA 6, které ukazují směr trhu k digitálu a obří koncentraci tržeb u jednoho titulu. Na druhé straně stojí zavírání menších studií jako Bonfire a přesuny talentů do nezávislosti. Regulace sociálních sítí v UK se dotkne herní komunity kolem streamingu."
+                                          }
+                                      ]
+                     },
+                     {
+                         "date":  "2026-12-08",
+                         "title":  "Gaming News 2026-12-08",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-08-430562df707b818cb6a7c0b999441a05",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "GTA 6 se podle zpráv stalo velkým úspěchem a hráči už sepisují seznam vylepšení kvality hry, o která by chtěli v post-launch updatech (IGN)."
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "The Game Awards odhalily finální nominaci v hráčské anketě, kam se dostalo GTA 6 a hned dvě hry od Capcomu (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Resident Evil Veronica se ukáže na The Game Awards a mluví se o vydání až v druhé polovině příštího roku (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Star Wars: Galactic Racer dostává bezplatný update Speed Legends s osmi novými scénáři, dvěma závodníky, soukromými lobby a předělatelnými ovladači (Zing, Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Pokračování série The Talos Principle dostalo datum vydání a novou ukázku (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Gran Turismo 7 chystá velkou aktualizaci s novými auty a návratem známého okruhu, vychází už tento týden (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Fable bude mít nejdelší hlavní příběh v sérii, i když na poměry moderních RPG krátký (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Modeři přidali do GTA 6 sněhovou nadílku a ukazují gameplay ze zasněžené Leonidy (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Rocksteady má údajně v roce 2028 vrátit sérii Batman: Arkham, řeč je i o hře se Supermanem (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Valve záhadně vypnulo matchmaking v Portal 2 co-op, možná kvůli údajnému exploitu umožňujícímu vzdálené spuštění kódu (Kotaku)."
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešním tématem je hlavně GTA 6, které dominuje nominacím i komunitním debatám, a blížící se The Game Awards s očekávanými ukázkami (Resident Evil Veronica, další velké tituly). Mezitím přicházejí i příjemné bezplatné updaty a nová data vydání."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Více než 200 herních studií se zavřelo za poslední čtyři roky, 89 % z nich v Severní Americe a Evropě, oproti pouhým 58 v letech 2017–2021 (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Fortnite překonal rekord: koncert Drakea v události Out of Time přilákal přes 19 milionů souběžných hráčů, největší akci v historii hry (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Take-Two potvrdilo přípravy PC verze GTA 6 a bojuje proti neoficiálním portům (Zing)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Britská vláda (výbor DCMS) zahájila šetření stavu herního průmyslu a způsobů jeho podpory (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Rockstar daroval Národní knihovně Francie unikátní sbírku vývojových materiálů z GTA 6 (GamesIndustry.biz)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Blizzard potvrdil, že BlizzCon v roce 2027 nebude, a místo něj uspořádá na začátku roku showcase (Kotaku)."
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Nintendo představilo prázdninové slevy na hry a hardware pro Switch 2 (Kotaku)."
+                                                            }
+                                                        ],
+                                              "summary":  "Byznysově dominuje znepokojivá statistika zavírání studií a naopak rekordní úspěch Fortnite. Mezi další témata patří příprava PC verze GTA 6, vládní zájem o britský herní průmysl a změny v plánech BlizzConu."
+                                          }
+                                      ]
+                     },
+                     {
+                         "date":  "2026-12-07",
+                         "title":  "Gaming News 2026-12-07",
+                         "url":  "https://app.notion.com/p/Gaming-News-2026-12-07-42f562df707b81379f26eb014d6aedeb",
+                         "sections":  [
+                                          {
+                                              "name":  "Herní oznámení",
+                                              "items":  [
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "Bethesda pozvala těžce nemocného fanouška Skyrimu, aby si předčasně zahrál The Elder Scrolls 6: Sentinel, protože se bál, že se vydání nedožije. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  true,
+                                                                "text":  "AdHoc Studio potvrdilo druhou řadu superhrdinské adventury Dispatch a rozhodnutí z první řady budou mít v pokračování dopad na děj. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Ed Boon upřesnil svůj výrok, že další Mortal Kombat „není další reboot\", a uvedl na pravou míru spekulace o restartu série. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Star Wars: The Old Republic dostane s aktualizací 8 nový svět a nový příběh. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Tabletop Simulator 2.0 je v betě a přináší dedikované servery, nové nástroje a podporu Steam Decku. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Modder Drelvak chystá veřejné vydání modu, který z Diabla 1 udělá akční RPG z pohledu první osoby. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Režisér Crusader Kings 3 přiznal, že AI se v novém DLC použila na psaní některých eventů. Větším problémem byl podle něj nedostatečný schvalovací proces. (Zing)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Dnešní slevy zahrnují mimo jiné Pragmatu a Kirby and the World Beyond. (IGN)"
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešek patří hlavně Bethesdě, která nechala fanouška hrát The Elder Scrolls 6: Sentinel dopředu, a potvrzené druhé řadě Dispatch. Komunita pokračuje v modech a betách, jako jsou Diablo 1 z první osoby a Tabletop Simulator 2.0. U Crusader Kings 3 znovu vyvstala debata o používání AI při tvorbě her."
+                                          },
+                                          {
+                                              "name":  "Business",
+                                              "items":  [
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Vývojář nWay oznámil, že fighting hra Power Rangers: Battle for the Grid z roku 2019 bude stažena z prodeje na všech platformách a online podpora skončí později tento měsíc. (IGN)"
+                                                            },
+                                                            {
+                                                                "star":  false,
+                                                                "text":  "Podcasteři z Art Of The Brand kritizují, že GTA VI nepoužívá skutečné značky, a podle nich Rockstar nenásleduje Fortnite a přichází o příjmy z brandingu a product placementu. (Kotaku)"
+                                                            }
+                                                        ],
+                                              "summary":  "Dnešní business zprávy jsou skromné a nezahrnují žádné akvizice, finanční výsledky ani layoffs. Delisting Power Rangers: Battle for the Grid ukazuje, jak krátký je životní cyklus online titulů. Debata kolem GTA VI se týká toho, jak velkou roli mají mít v AAA hrách reálné značky."
+                                          }
+                                      ]
+                     },
+                     {
                          "date":  "2026-12-06",
                          "title":  "Gaming News 2026-12-06",
                          "url":  "https://app.notion.com/p/Gaming-News-2026-12-06-42e562df707b81a7838ac83beeaeaa38",
